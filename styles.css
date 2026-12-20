@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; background: #0b1020; color: #eef2ff; margin: 0; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: #131b33; }
+.container { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1rem; }
+.banner, .card { background: #131b33; border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; }
+select, button { padding: 0.5rem 0.75rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: #1c284b; color: #fff; cursor: pointer; }
